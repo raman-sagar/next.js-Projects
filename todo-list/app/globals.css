@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer components {
+  .main-container {
+    @apply bg-emerald-400 max-w-md mx-auto mt-10 p-6 rounded-xl shadow-lg border border-slate-200;
+  }
+  .todo-heading {
+    @apply text-center text-purple-600 text-2xl font-bold mb-6 
+  }
+  .stats-div {
+    @apply grid grid-cols-3 gap-4 mb-6 text-center text-sm font-medium;
+  }
+  .total {
+    @apply p-2 bg-blue-50 text-blue-700 rounded-lg;
+  }
+  .done {
+    @apply p-2 bg-green-50 text-green-700 rounded-lg;
+  }
+  .pending {
+    @apply p-2 bg-amber-50 text-amber-700 rounded-lg;
+  }
+  .input-field {
+    @apply flex-1 px-4 py-2 border bg-white text-blue-400 border-blue-300  rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500;
+  }
+  .add-button {
+    @apply bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition cursor-pointer active:scale-95 duration-150;
+  }
+  .delete-button {
+    @apply p-2 rounded-md bg-red-500 text-white hover:text-red-200 text-sm font-semibold cursor-pointer active:scale-95 duration-150;
+  }
+  .todo-items {
+    @apply flex items-center justify-between p-3 border-2 border-purple-300 bg-cyan-100 rounded-lg hover:bg-slate-50 transition;
+  }
+  .loading-div {
+    @apply min-h-screen flex flex-col justify-center items-center;
+  }
+  .loader {
+    @apply animate-spin rounded-full size-10 inline-block border-b-5 border-blue-400;
+  }
+  .loader-text {
+    @apply text-2xl font-bold text-blue-700;
+  }
+}
